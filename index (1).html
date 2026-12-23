@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<!-- GOOGLE DOĞRULAMA ETİKETİNİ BU SATIRIN ALTINA YAPIŞTIR -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Klasik Sinema: Ücretsiz Klasik Film İzle</title>
+<meta name="description" content="Kamu malı klasik filmleri ücretsiz izle: korku, komedi, gerilim ve bilim kurgu.">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#14110f;color:#f3ead9;font:16px/1.5 system-ui,sans-serif}
+header,main,footer{max-width:960px;margin:auto;padding:16px}
+h1{color:#e8b04a;margin:0;font-family:Georgia,serif}
+input{width:100%;padding:12px;margin:12px 0;border-radius:8px;border:1px solid #4a4038;background:#221d19;color:inherit;font-size:16px}
+nav button{margin:0 6px 6px 0;padding:8px 14px;border-radius:20px;border:1px solid #e8b04a;background:none;color:inherit}
+nav button[aria-pressed=true]{background:#e8b04a;color:#14110f}
+main{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px}
+.film button{width:100%;padding:0;border:0;background:#221d19;cursor:pointer;border-radius:8px;overflow:hidden}
+.film img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+h2{font-size:1rem;margin:8px 0 0}.film p{margin:4px 0;font-size:.85rem}.m{color:#b9a98f}a{color:#e8b04a;font-size:.85rem}
+[hidden]{display:none!important}
+#oynatici{position:fixed;inset:0;background:#000e;display:flex;flex-direction:column;justify-content:center;padding:12px;z-index:9}
+#oynatici video,#oynatici iframe{width:100%;max-width:960px;aspect-ratio:16/9;border:0;margin:auto}
+#kapat{align-self:flex-end;padding:10px 16px;font-size:16px}
+</style>
+</head>
+<body>
+<header><h1>Klasik Sinema</h1><p>Kamu malı klasik filmler, ücretsiz.</p>
+<input id="ara" type="search" placeholder="Film ara..." aria-label="Film ara">
+<nav><button aria-pressed="true">Tümü</button><button aria-pressed="false">Korku</button><button aria-pressed="false">Komedi</button><button aria-pressed="false">Gerilim</button><button aria-pressed="false">Bilim Kurgu</button></nav></header>
+<main>
+<article class="film" data-tur="Gerilim">
+<button data-id="Charade19631280x696" data-ad="Charade"><img loading="lazy" src="https://archive.org/services/img/Charade19631280x696" alt="Charade (1963) afişi"></button>
+<h2>Charade</h2><p class="m">1963 · Gerilim</p><p>Audrey Hepburn ve Cary Grant ile Paris&#x27;te gizem, romantizm ve komedi.</p>
+</article>
+<article class="film" data-tur="Komedi">
+<button data-id="HisGirlFriday-1940" data-ad="His Girl Friday"><img loading="lazy" src="https://archive.org/services/img/HisGirlFriday-1940" alt="His Girl Friday (1940) afişi"></button>
+<h2>His Girl Friday</h2><p class="m">1940 · Komedi</p><p>Bir gazete editörü, eski eşini işte tutmak için her yolu dener.</p>
+</article>
+<article class="film" data-tur="Korku">
+<button data-id="Night.Of.The.Living.Dead_1080p" data-ad="Night of the Living Dead"><img loading="lazy" src="https://archive.org/services/img/Night.Of.The.Living.Dead_1080p" alt="Night of the Living Dead (1968) afişi"></button>
+<h2>Night of the Living Dead</h2><p class="m">1968 · Korku</p><p>George Romero&#x27;nun zombi sinemasını başlatan klasiği.</p>
+</article>
+<article class="film" data-tur="Korku">
+<button data-id="house_on_haunted_hill" data-ad="House on Haunted Hill"><img loading="lazy" src="https://archive.org/services/img/house_on_haunted_hill" alt="House on Haunted Hill (1959) afişi"></button>
+<h2>House on Haunted Hill</h2><p class="m">1959 · Korku</p><p>Perili bir evde bir gece kalana büyük ödül vaat edilir.</p>
+</article>
+<article class="film" data-tur="Korku">
+<button data-id="CarnivalOfSoulsVideoQualityUpgrade" data-ad="Carnival of Souls"><img loading="lazy" src="https://archive.org/services/img/CarnivalOfSoulsVideoQualityUpgrade" alt="Carnival of Souls (1962) afişi"></button>
+<h2>Carnival of Souls</h2><p class="m">1962 · Korku</p><p>Kazadan kurtulan bir kadının peşini gizemli bir adam bırakmaz.</p>
+</article>
+<article class="film" data-tur="Korku">
+<button data-id="nosferatu-1922_202504" data-ad="Nosferatu"><img loading="lazy" src="https://archive.org/services/img/nosferatu-1922_202504" alt="Nosferatu (1922) afişi"></button>
+<h2>Nosferatu</h2><p class="m">1922 · Korku</p><p>Sinemanın ilk büyük vampir filmi. Sessiz film.</p>
+</article>
+<article class="film" data-tur="Bilim Kurgu">
+<button data-id="plan-94-k" data-ad="Plan 9 From Outer Space"><img loading="lazy" src="https://archive.org/services/img/plan-94-k" alt="Plan 9 From Outer Space (1959) afişi"></button>
+<h2>Plan 9 From Outer Space</h2><p class="m">1959 · Bilim Kurgu</p><p>Uzaylılar ölüleri diriltir. Kült bir film (renklendirilmiş).</p>
+</article>
+</main>
+<footer><p>Film kaynağı: Internet Archive.</p></footer>
+<div id="oynatici" hidden><button id="kapat">Kapat ✕</button><p id="durum" role="status"></p><video id="video" controls playsinline hidden></video><iframe id="yedek" title="Film oynatıcı" sandbox="allow-scripts allow-same-origin" allow="fullscreen" allowfullscreen hidden></iframe></div>
+<script>
+let tur="Tümü";
+const ara=document.getElementById("ara"),o=document.getElementById("oynatici"),v=document.getElementById("video");
+function suz(){const q=ara.value.toLowerCase();document.querySelectorAll(".film").forEach(f=>{
+f.hidden=!((tur==="Tümü"||f.dataset.tur===tur)&&f.querySelector("h2").textContent.toLowerCase().includes(q))})}
+ara.oninput=suz;
+document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{tur=b.textContent;
+document.querySelectorAll("nav button").forEach(x=>x.setAttribute("aria-pressed",x===b));suz()});
+const yedek=document.getElementById("yedek"),durum=document.getElementById("durum");
+let istek=0;
+async function oynat(id,ad){
+const no=++istek;o.hidden=false;v.hidden=true;yedek.hidden=true;durum.textContent=ad+" yükleniyor...";
+try{
+const veri=await (await fetch("https://archive.org/metadata/"+id)).json();
+const mp4=veri.files.filter(f=>f.name.toLowerCase().endsWith(".mp4")&&Number(f.size)>30e6).sort((x,y)=>x.size-y.size)[0];
+if(!mp4)throw new Error("mp4 yok");
+if(no!==istek)return;
+v.src="https://archive.org/download/"+id+"/"+mp4.name.split("/").map(encodeURIComponent).join("/");
+v.hidden=false;durum.textContent=ad;v.play().catch(()=>{});
+}catch(h){
+if(no!==istek)return;
+yedek.src="https://archive.org/embed/"+id;yedek.hidden=false;durum.textContent=ad;
+}}
+document.querySelectorAll(".film button").forEach(b=>b.onclick=()=>oynat(b.dataset.id,b.dataset.ad));
+document.getElementById("kapat").onclick=()=>{istek++;o.hidden=true;v.pause();v.removeAttribute("src");v.load();yedek.src="about:blank"};
+</script>
+</body>
+</html>
